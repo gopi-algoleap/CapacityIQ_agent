@@ -1,0 +1,47 @@
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+config/secrets*
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# --- Frontend (Vite/React) ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.eslintcache
+
+# --- Build / misc ---
+*.sqlite3
+*.db
+
+# Synthetic output (optional to commit; keep raw generators in git)
+data/synthetic/
+
+# --- Docs / data (requested) ---
+*.md
+data/
