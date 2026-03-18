@@ -40,8 +40,12 @@ frontend/.eslintcache
 *.db
 
 # Synthetic output (optional to commit; keep raw generators in git)
-data/synthetic/
+/data/synthetic/
 
 # --- Docs / data (requested) ---
 *.md
-data/
+/data/
+
+# Ensure backend synthetic generator stays tracked
+!backend/data/
+!backend/data/generator.py
